@@ -1,0 +1,531 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>529 Wellington — Winnipeg Steakhouse</title>
+<meta name="description" content="529 Wellington — Winnipeg's landmark steakhouse in a restored century-old mansion. Canadian Prime beef, an award-winning wine program, and online table reservations." />
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,300;9..144,400;9..144,500;9..144,600;9..144,700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<!-- Loading indicator -->
+<div class="preloader" id="preloader">
+  <div class="preloader__seal">
+    <svg viewBox="0 0 120 120"><circle cx="60" cy="60" r="54"/></svg>
+    <span>529</span>
+  </div>
+</div>
+
+<div class="grain-overlay" aria-hidden="true"></div>
+
+<!-- ===================== NAV ===================== -->
+<header class="nav" id="nav">
+  <div class="nav__inner">
+    <a href="#top" class="nav__brand">
+      <span class="seal seal--small">
+        <svg viewBox="0 0 120 120" aria-hidden="true">
+          <circle class="seal__ring" cx="60" cy="60" r="52"/>
+          <circle class="seal__ring seal__ring--inner" cx="60" cy="60" r="44"/>
+        </svg>
+        <span class="seal__num">529</span>
+      </span>
+      <span class="nav__brand-text">WELLINGTON</span>
+    </a>
+
+    <nav class="nav__links" id="navLinks">
+      <a href="#story">Story</a>
+      <a href="#beef">Beef</a>
+      <a href="#menu">Menu</a>
+      <a href="#wine">Wine</a>
+      <a href="#awards">Awards</a>
+      <a href="#gallery">Interior</a>
+      <a href="#contact">Contact</a>
+    </nav>
+
+    <div class="nav__actions">
+      <a href="tel:+12044878325" class="nav__phone">204.487.8325</a>
+      <a href="#reserve" class="btn btn--brass btn--sm">Reserve</a>
+      <button class="nav__burger" id="burger" aria-label="Toggle menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<!-- ===================== HERO ===================== -->
+<section class="hero" id="top">
+  <div class="hero__bg" id="heroBg">
+<img class="hero__photo" src="img/hero-bg.png" alt="">
+<div class="hero__overlay"></div>
+
+  </div>
+
+  <div class="hero__content container">
+    <p class="eyebrow reveal-up">Ashdown House · Crescentwood · Winnipeg</p>
+    <h1 class="hero__title">
+      <span class="reveal-up" style="--d:0.05s">Equally</span>
+      <span class="reveal-up hero__title-italic" style="--d:0.15s">rare</span>
+      <span class="reveal-up" style="--d:0.25s">and well done.</span>
+    </h1>
+    <p class="hero__sub reveal-up" style="--d:0.4s">
+      For almost 20 years, 529 Wellington has set the standard for fine
+      dining in Winnipeg — Canadian Prime beef, an award-winning wine
+      program, and a dining room inside a restored early-1900s mansion.
+    </p>
+    <div class="hero__cta reveal-up" style="--d:0.55s">
+      <a href="#reserve" class="btn btn--brass">Reserve a table</a>
+      <a href="#story" class="btn btn--ghost">Discover the story ↓</a>
+    </div>
+  </div>
+
+  <div class="hero__seal-wrap reveal-scale" style="--d:0.3s">
+    <div class="seal seal--hero" id="heroSeal">
+      <svg viewBox="0 0 200 200" aria-hidden="true">
+        <circle class="seal__ring" cx="100" cy="100" r="92"/>
+        <circle class="seal__ring seal__ring--inner" cx="100" cy="100" r="78"/>
+        <path id="sealTextPath" d="M 100,100 m -60,0 a 60,60 0 1,1 120,0 a 60,60 0 1,1 -120,0" fill="none"/>
+        <text class="seal__orbit-text">
+          <textPath href="#sealTextPath" startOffset="0%">WINNIPEG · STEAKHOUSE · EST. MMVI ·</textPath>
+        </text>
+      </svg>
+      <span class="seal__num seal__num--hero">529</span>
+    </div>
+  </div>
+
+  <div class="hero__scroll-cue">
+    <span></span>
+    <p>scroll</p>
+  </div>
+</section>
+
+<!-- ===================== AWARDS TICKER ===================== -->
+<div class="ticker">
+  <div class="ticker__track">
+    <span>Wine Spectator Award of Excellence — since 2002</span>
+    <span>·</span>
+    <span>Best of Award of Excellence — only restaurant in Manitoba</span>
+    <span>·</span>
+    <span>Certified Canadian Prime Beef</span>
+    <span>·</span>
+    <span>Winnipeg's favourite steakhouse for almost 20 years</span>
+    <span>·</span>
+    <span>Wine Spectator Award of Excellence — since 2002</span>
+    <span>·</span>
+    <span>Best of Award of Excellence — only restaurant in Manitoba</span>
+    <span>·</span>
+    <span>Certified Canadian Prime Beef</span>
+    <span>·</span>
+    <span>Winnipeg's favourite steakhouse for almost 20 years</span>
+    <span>·</span>
+  </div>
+</div>
+
+<!-- ===================== STORY ===================== -->
+<section class="section story" id="story">
+  <div class="container story__grid">
+    <div class="story__text">
+      <p class="eyebrow reveal-up">Our story</p>
+      <h2 class="reveal-up">A mansion that has lived three lives.</h2>
+      <p class="reveal-up">
+        The house on Wellington Crescent was built more than a century ago
+        for a successful hardware merchant — which is how it earned its
+        historic name, Ashdown House. Years later the Shriners bought the
+        building, and when they built a temple of their own, the mansion
+        found its next life as a steakhouse.
+      </p>
+      <p class="reveal-up">
+        Today 529 Wellington sits on one of the city's more unusual corners
+        — a synagogue, a Lutheran church, and a cathedral all share the same
+        intersection — just steps from the Assiniboine River in the quiet,
+        elegant neighbourhood of Crescentwood. The mansion's rooms still
+        carry their original character: guests are seated through a
+        sequence of intimate rooms that feel more like a private home than
+        a typical dining room.
+      </p>
+      <p class="reveal-up">
+        Almost 20 years after opening, 529 Wellington still holds the bar
+        it set for itself — five-star marks for food, service, and setting,
+        year after year.
+      </p>
+    </div>
+
+    <div class="story__timeline reveal-up">
+      <div class="timeline">
+        <div class="timeline__item">
+          <span class="timeline__year">Early 1900s</span>
+          <p>The mansion is built for a hardware merchant on Wellington Crescent.</p>
+        </div>
+        <div class="timeline__item">
+          <span class="timeline__year">Mid-century</span>
+          <p>The Shriners fraternity acquires the building and makes it their home.</p>
+        </div>
+        <div class="timeline__item">
+          <span class="timeline__year">Steakhouse opens</span>
+          <p>When the Shriners build their own temple, the mansion becomes a restaurant.</p>
+        </div>
+        <div class="timeline__item">
+          <span class="timeline__year">Today</span>
+          <p>Almost 20 years as Winnipeg's favourite steakhouse, with national wine and dining honours.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== BEEF / TOUR DE BEEF ===================== -->
+<section class="section beef" id="beef">
+  <div class="container">
+    <p class="eyebrow reveal-up">Simply the best in beef</p>
+    <h2 class="reveal-up">Less than one percent of Canadian beef<br class="br-desktop"> earns the Prime distinction.</h2>
+    <p class="section-lead reveal-up">
+      529 Wellington is the only restaurant where you'll find that category
+      on the menu. Every dinner opens with the Tour de Beef — your server
+      brings a selection of cuts tableside, walks you through where each one
+      comes from, and helps you choose your doneness, side, and sauce.
+    </p>
+
+    <div class="tour-de-beef reveal-up">
+      <div class="tdb__panel">
+        <span class="tdb__label">01 — Choose your cut</span>
+        <div class="tdb__options" id="cutOptions">
+          <button class="tdb__chip is-active" data-cut="ribeye">Ribeye</button>
+          <button class="tdb__chip" data-cut="strip">New York Strip</button>
+          <button class="tdb__chip" data-cut="filet">Filet Mignon</button>
+          <button class="tdb__chip" data-cut="tomahawk">Tomahawk</button>
+        </div>
+
+        <span class="tdb__label">02 — Doneness</span>
+        <input type="range" min="0" max="4" value="2" step="1" id="donenessRange" class="tdb__range" aria-label="Doneness level">
+        <div class="tdb__scale">
+          <span>Rare</span><span>Medium&nbsp;Rare</span><span>Medium</span><span>Medium&nbsp;Well</span><span>Well&nbsp;Done</span>
+        </div>
+
+        <span class="tdb__label">03 — Side and sauce</span>
+        <div class="tdb__options tdb__options--multi" id="sideOptions">
+          <button class="tdb__chip is-active" data-side="potato">Twice-Baked Potato</button>
+          <button class="tdb__chip" data-side="mushroom">Wild Mushrooms</button>
+          <button class="tdb__chip" data-side="bearnaise">Béarnaise Sauce</button>
+          <button class="tdb__chip" data-side="foiegras">Seared Foie Gras</button>
+        </div>
+      </div>
+
+      <div class="tdb__visual">
+        <div class="steak-photo" id="steakVisual">
+          <img
+            id="steakImage"
+            src="img/steaks/ribeye-medium.png"
+            alt="Ribeye steak cooked medium on a white plate"
+            loading="eager"
+          />
+        </div>
+        <p class="tdb__summary" id="tdbSummary">Ribeye, medium rare, with Twice-Baked Potato.</p>
+        <p class="tdb__disclaimer">Real steak photo — doneness changes with the slider.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== MENU ===================== -->
+<section class="section menu" id="menu">
+  <div class="container">
+    <p class="eyebrow reveal-up">Menus</p>
+    <h2 class="reveal-up">Lunch, dinner, and everything in between.</h2>
+    <p class="section-lead reveal-up">
+      Lunch is served Monday to Friday, 11:00 a.m. to 2:00 p.m. Dinner runs
+      Monday to Sunday from 4:30 p.m. Below is our current menu, straight
+      from the dining room floor — tap a course to open it.
+    </p>
+
+    <div class="menu-tabs reveal-up" id="menuTabs" role="tablist">
+      <button class="menu-tab is-active" data-menu="lunch" role="tab" aria-selected="true">Lunch</button>
+      <button class="menu-tab" data-menu="dinner" role="tab" aria-selected="false">Dinner</button>
+      <button class="menu-tab" data-menu="dessert" role="tab" aria-selected="false">Dessert</button>
+      <button class="menu-tab" data-menu="caviar" role="tab" aria-selected="false">Caviar</button>
+    </div>
+
+    <div class="menu-panel reveal-up" id="menuPanel" role="tabpanel"></div>
+
+    <p class="fine-print">* Prices in CAD. Market-priced items are quoted by your server.</p>
+  </div>
+</section>
+
+<!-- ===================== WINE ===================== -->
+<section class="section wine" id="wine">
+  <div class="container">
+    <p class="eyebrow reveal-up">Wine program</p>
+    <h2 class="reveal-up">A cellar built one relationship at a time.</h2>
+    <p class="section-lead reveal-up">
+      When 529 Wellington opened, the goal was simple: assemble the best
+      wine list in Canada. Working with the sommeliers at Jones &amp; Company
+      Wine Merchants, the list has grown into one of the country's most
+      decorated — and it keeps growing every year.
+    </p>
+
+    <div class="wine__accolades reveal-up">
+      <div class="accolade-card">
+        <span class="accolade-card__year">Since 2002</span>
+        <h3>Wine Spectator Award of Excellence</h3>
+        <p>Awarded every year since our very first submission, for a broad list with real attention to food pairing.</p>
+      </div>
+      <div class="accolade-card">
+        <span class="accolade-card__year">Since 2003</span>
+        <h3>Best of Award of Excellence</h3>
+        <p>The only restaurant in Manitoba — and one of a handful in Canada — to hold this designation.</p>
+      </div>
+    </div>
+
+    <div class="wine__columns">
+      <div class="wine__col reveal-up">
+        <h3 class="wine__col-title">By the glass</h3>
+        <ul class="wine-list" id="wineByGlass"></ul>
+      </div>
+      <div class="wine__col reveal-up">
+        <h3 class="wine__col-title">From the reserve list</h3>
+        <ul class="wine-list wine-list--reserve" id="wineReserve"></ul>
+      </div>
+    </div>
+
+    <div class="wine__cta reveal-up">
+      <a class="btn btn--outline" href="https://529wellington.ca/wp-content/uploads/2024/12/529-Wine-November-2024.pdf" target="_blank" rel="noopener">View the full wine list (PDF) ↗</a>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== AWARDS ===================== -->
+<section class="section awards" id="awards">
+  <div class="container">
+    <p class="eyebrow reveal-up">Awards and recognition</p>
+    <h2 class="reveal-up">Recognized for consistency, not just a single season.</h2>
+
+    <div class="awards__grid">
+      <div class="award-card reveal-up">
+        <div class="award-card__icon">
+          <svg viewBox="0 0 60 60"><path d="M30 4 L36 22 L55 22 L39 33 L45 52 L30 40 L15 52 L21 33 L5 22 L24 22 Z"/></svg>
+        </div>
+        <h3>Distinguished Restaurants of North America</h3>
+        <p>A member of DRNA's independent registry of the continent's finest restaurants.</p>
+      </div>
+      <div class="award-card reveal-up">
+        <div class="award-card__icon">
+          <svg viewBox="0 0 60 60"><path d="M30 4 L36 22 L55 22 L39 33 L45 52 L30 40 L15 52 L21 33 L5 22 L24 22 Z"/></svg>
+        </div>
+        <h3>Winnipeg Nightlife Awards</h3>
+        <p>Voted Best Steakhouse in the city by the people who live here.</p>
+      </div>
+      <div class="award-card reveal-up">
+        <div class="award-card__icon">
+          <svg viewBox="0 0 60 60"><path d="M30 4 L36 22 L55 22 L39 33 L45 52 L30 40 L15 52 L21 33 L5 22 L24 22 Z"/></svg>
+        </div>
+        <h3>Wine Spectator</h3>
+        <p>Award of Excellence every year since 2002; Best of Award of Excellence since 2003.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== INTERIOR / GALLERY ===================== -->
+<section class="section gallery" id="gallery">
+  <div class="container">
+    <p class="eyebrow reveal-up">Inside the mansion</p>
+    <h2 class="reveal-up">Every room has its own character.</h2>
+  </div>
+
+  <div class="gallery__grid">
+    <div class="gallery__item gallery__item--wide reveal-up" style="--tone:#241a13;">
+      <span>Main dining room</span>
+      <p>High ceilings and a fireplace original to the mansion.</p>
+    </div>
+    <div class="gallery__item reveal-up" style="--tone:#1c231d;">
+      <span>The terrace</span>
+      <p>Summer dinners by the Assiniboine.</p>
+    </div>
+    <div class="gallery__item reveal-up" style="--tone:#251418;">
+      <span>The wine cellar</span>
+      <p>An award-winning list resting under brick vaults.</p>
+    </div>
+    <div class="gallery__item gallery__item--wide reveal-up" style="--tone:#1a1a24;">
+      <span>Private dining room</span>
+      <p>For celebrations and business dinners alike.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== HOURS ===================== -->
+<section class="section hours-teaser">
+  <div class="container hours-teaser__grid">
+    <div class="reveal-up">
+      <p class="eyebrow">Hours</p>
+      <h2>Lunch on weekdays, dinner every evening.</h2>
+      <div class="hours-table">
+        <div class="hours-row"><span>Monday — Thursday</span><span>11:00 a.m. — 10:00 p.m.</span></div>
+        <div class="hours-row"><span>Friday</span><span>11:00 a.m. — 11:00 p.m.</span></div>
+        <div class="hours-row"><span>Saturday</span><span>4:00 p.m. — 11:00 p.m.</span></div>
+        <div class="hours-row"><span>Sunday</span><span>4:30 p.m. — 9:00 p.m.</span></div>
+      </div>
+      <p class="fine-print">Dress code: business or business casual.</p>
+    </div>
+    <div class="reveal-up hours-teaser__cta-card">
+      <p>Planning something special — a private room, a large party, or a gift card? Our team is happy to help before you even arrive.</p>
+      <a href="tel:+12044878325" class="btn btn--outline">204.487.8325 (48-STEAK)</a>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== RESERVE ===================== -->
+<section class="section reserve" id="reserve">
+  <div class="container">
+    <p class="eyebrow reveal-up">Reservations</p>
+    <h2 class="reveal-up">Your table is waiting.</h2>
+    <p class="section-lead reveal-up">
+      Pick a date and time — the system checks real availability and
+      confirms your booking instantly. For parties larger than 12 guests,
+      please call us directly.
+    </p>
+
+    <form class="reserve-form reveal-up" id="reserveForm" novalidate>
+      <div class="reserve-form__row">
+        <div class="field">
+          <label for="date">Date</label>
+          <input type="date" id="date" name="date" required>
+        </div>
+        <div class="field">
+          <label for="guests">Guests</label>
+          <div class="stepper">
+            <button type="button" class="stepper__btn" data-step="-1" aria-label="Decrease guests">−</button>
+            <input type="number" id="guests" name="guests" min="1" max="12" value="2" readonly>
+            <button type="button" class="stepper__btn" data-step="1" aria-label="Increase guests">+</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="field">
+        <label>Time</label>
+        <div class="time-slots" id="timeSlots">
+          <p class="time-slots__hint">Choose a date to see available times.</p>
+        </div>
+      </div>
+
+      <div class="reserve-form__row">
+        <div class="field">
+          <label for="seating">Seating</label>
+          <select id="seating" name="seating">
+            <option value="dining-room">Main dining room</option>
+            <option value="terrace">Terrace</option>
+          </select>
+        </div>
+        <div class="field">
+          <label for="occasion">Occasion (optional)</label>
+          <select id="occasion" name="occasion">
+            <option value="">Just dinner</option>
+            <option value="birthday">Birthday</option>
+            <option value="anniversary">Anniversary</option>
+            <option value="business">Business dinner</option>
+            <option value="celebration">Special celebration</option>
+          </select>
+        </div>
+      </div>
+
+      <div class="reserve-form__row">
+        <div class="field">
+          <label for="name">Name</label>
+          <input type="text" id="name" name="name" placeholder="Your name" required autocomplete="name">
+        </div>
+        <div class="field">
+          <label for="phone">Phone</label>
+          <input type="tel" id="phone" name="phone" placeholder="(204) 000-0000" required autocomplete="tel">
+        </div>
+      </div>
+
+      <div class="field">
+        <label for="email">Email (optional)</label>
+        <input type="email" id="email" name="email" placeholder="you@example.com" autocomplete="email">
+      </div>
+
+      <div class="field">
+        <label for="notes">Special requests (optional)</label>
+        <textarea id="notes" name="notes" rows="2" placeholder="Allergies, high chair, special requests..."></textarea>
+      </div>
+
+      <input type="hidden" id="selectedTime" name="time">
+
+      <div class="reserve-form__submit">
+        <button type="submit" class="btn btn--brass btn--lg" id="submitBtn">Confirm reservation</button>
+        <p class="form-error" id="formError" role="alert"></p>
+      </div>
+    </form>
+
+    <!-- Confirmation card -->
+    <div class="confirmation" id="confirmation" hidden>
+      <div class="confirmation__seal">
+        <svg viewBox="0 0 120 120"><circle cx="60" cy="60" r="54"/></svg>
+        <span>✓</span>
+      </div>
+      <h3>Reservation confirmed</h3>
+      <p>Confirmation code</p>
+      <p class="confirmation__code" id="confCode">529-XXXXXX</p>
+      <p class="confirmation__details" id="confDetails"></p>
+      <button class="btn btn--ghost" id="newReservationBtn">Make another reservation</button>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== CONTACT ===================== -->
+<section class="section contact" id="contact">
+  <div class="container contact__grid">
+    <div class="reveal-up">
+      <p class="eyebrow">Contact</p>
+      <h2>529 Wellington Crescent</h2>
+      <p>Winnipeg, MB R3M 0A1, Canada</p>
+      <ul class="contact__list">
+        <li><strong>Reservations:</strong> <a href="tel:+12044878325">204.487.8325</a> (48-STEAK)</li>
+        <li><strong>Email:</strong> <a href="mailto:529ops@wowhospitality.com">529ops@wowhospitality.com</a></li>
+        <li><strong>Neighbourhood:</strong> Crescentwood, along the Assiniboine River</li>
+      </ul>
+      <a href="#reserve" class="btn btn--brass">Reserve a table</a>
+    </div>
+    <div class="contact__map reveal-up">
+      <iframe
+        title="Map to 529 Wellington"
+        loading="lazy"
+        referrerpolicy="no-referrer-when-downgrade"
+        src="https://www.google.com/maps?q=529+Wellington+Crescent+Winnipeg+MB&output=embed">
+      </iframe>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== FOOTER ===================== -->
+<footer class="footer">
+  <div class="container footer__grid">
+    <div class="footer__brand">
+      <span class="seal seal--small">
+        <svg viewBox="0 0 120 120" aria-hidden="true">
+          <circle class="seal__ring" cx="60" cy="60" r="52"/>
+          <circle class="seal__ring seal__ring--inner" cx="60" cy="60" r="44"/>
+        </svg>
+        <span class="seal__num">529</span>
+      </span>
+      <p>Equally rare and well done.</p>
+    </div>
+    <nav class="footer__links">
+      <a href="#story">Story</a>
+      <a href="#beef">Beef</a>
+      <a href="#menu">Menu</a>
+      <a href="#wine">Wine</a>
+      <a href="#awards">Awards</a>
+      <a href="#reserve">Reservations</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <p class="footer__legal">© <span id="year"></span> 529 Wellington. Unofficial demo site — not affiliated with WOW Hospitality Concepts Inc.</p>
+  </div>
+</footer>
+
+<script src="js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,15 @@
+{
+  "name": "529-wellington",
+  "version": "1.0.0",
+  "description": "529 Wellington Steakhouse — сайт и система резервации столиков",
+  "main": "server.js",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^4.19.2"
+  }
+}
